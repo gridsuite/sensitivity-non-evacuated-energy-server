@@ -38,6 +38,6 @@
     <!--
         our logs
     -->
-    <logger name="org.gridsuite.sensitivityanalysis.server" level="trace"/>
+    <logger name="org.gridsuite.nonevacuatedenergy.server" level="trace"/>
 
 </configuration>

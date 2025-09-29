@@ -1,36 +1,5 @@
 databaseChangeLog:
 
   - include:
-      file: changesets/changelog_20220817T121937Z.xml
+      file: changesets/changelog_20250929T124747Z.xml
       relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20221013T103130Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20221215T143953Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20230830T072336Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20231201T122431Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20240205T102706Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20231226T170539Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20240213T083937Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20240403T121850Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20240408T113947Z.xml
-      relativeToChangelogFile: true
-  - include:
-      file: changesets/changelog_20240527T155043Z.xml
-      relativeToChangelogFile: true
-
