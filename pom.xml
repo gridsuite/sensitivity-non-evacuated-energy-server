@@ -18,18 +18,18 @@
     </parent>
 
     <groupId>org.gridsuite</groupId>
-    <artifactId>gridsuite-sensitivity-analysis-server</artifactId>
+    <artifactId>gridsuite-sensitivity-non-evacuated-energy-server</artifactId>
     <version>2.24.0-SNAPSHOT</version>
 
     <packaging>jar</packaging>
-    <name>Sensitivity analysis server</name>
-    <description>Sensitivity analysis service</description>
+    <name>Sensitivity non evacuated energy server</name>
+    <description>Sensitivity non evacuated energy service</description>
     <url>http://www.gridsuite.org/</url>
 
     <scm>
-        <connection>scm:git:https://github.com/gridsuite/sensitivity-analysis-server.git</connection>
-        <developerConnection>scm:git:https://github.com/gridsuite/sensitivity-analysis-server.git</developerConnection>
-        <url>https://github.com/gridsuite/sensitivity-analysis-server</url>
+        <connection>scm:git:https://github.com/gridsuite/sensitivity-non-evacuated-energy-server.git</connection>
+        <developerConnection>scm:git:https://github.com/gridsuite/sensitivity-non-evacuated-energy-server.git</developerConnection>
+        <url>https://github.com/gridsuite/sensitivity-non-evacuated-energy-server</url>
     </scm>
 
     <developers>
@@ -44,11 +44,11 @@
     <properties>
 
         <gridsuite-dependencies.version>43.0.0</gridsuite-dependencies.version>
-        <liquibase-hibernate-package>org.gridsuite.sensitivityanalysis.server</liquibase-hibernate-package>
+        <liquibase-hibernate-package>org.gridsuite.sensitivitynonevacuatedenergy.server</liquibase-hibernate-package>
         <db-util.version>1.0.5</db-util.version>
         <mockwebserver3.version>5.0.0-alpha.14</mockwebserver3.version>
         <sonar.organization>gridsuite</sonar.organization>
-        <sonar.projectKey>org.gridsuite:sensitivity-analysis-server</sonar.projectKey>
+        <sonar.projectKey>org.gridsuite:sensitivity-non-evacuated-energy-server</sonar.projectKey>
     </properties>
 
     <build>
